@@ -1,0 +1,15 @@
+.build/
+Core/.build/
+.build-tools/
+.vendor/
+.runtime/
+dist/
+.smoke/*
+!.smoke/make-fixture.sh
+!.smoke/assert-conversation.py
+*.log
+.*-log.txt
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+.DS_Store
